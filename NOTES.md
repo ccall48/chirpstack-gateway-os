@@ -15,3 +15,4 @@
 ### All targets
 
 * `kmod-tun` = Required for OpenVPN
+* `chirpstack-lorawan-stats` + `collectd-mod-exec` = LoRaWAN statistics (active devices, uplink / downlink airtime, packets) under Statistics → Graphs → LoRaWAN
