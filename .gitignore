@@ -8,3 +8,6 @@
 /conf/.config
 /conf/files
 /conf/patches
+
+# macOS
+.DS_Store
